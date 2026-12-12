@@ -1,5 +1,7 @@
 # Nexus Admin
 
+![Project banner](./assets/banner.svg)
+
 An admin/dashboard frontend project built with **React + TypeScript + Vite**.
 
 ## Overview
